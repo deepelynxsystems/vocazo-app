@@ -10,10 +10,9 @@ A language app built inside [Deepelynx](https://deepelynx.com), the AI that reme
 
 [**Join the waitlist →**](https://deepelynx.com) · [Türkçe](README.tr.md)
 
-<!-- Replace VIDEO_ID with the YouTube video ID before publishing -->
-[![Watch the 90-second demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Deepelynx. All your apps. One AI.](https://img.youtube.com/vi/D3fWvwWxBO0/maxresdefault.jpg)](https://www.youtube.com/watch?v=D3fWvwWxBO0)
 
-*▶ 90-second demo*
+*▶ Deepelynx in 90 seconds — the home of Vocazo*
 
 </div>
 
@@ -58,7 +57,6 @@ Plus:
 
 ## Screenshots
 
-<!-- Add 3–4 screenshots: language picker, today screen, a scene, AI conversation -->
 | Pick your languages | Today | A scene | Speak with AI |
 |---|---|---|---|
 | ![](assets/screen-languages.png) | ![](assets/screen-today.png) | ![](assets/screen-scene.png) | ![](assets/screen-speak.png) |
