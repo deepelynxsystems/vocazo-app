@@ -116,6 +116,6 @@ Vocazo and Deepelynx are closed-source; no code lives here. This repo is the pub
 
 <div align="center">
 
-© 2026 Deepelynx. All rights reserved.
+© 2025 Deepelynx. All rights reserved.
 
 </div>

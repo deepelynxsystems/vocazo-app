@@ -116,6 +116,6 @@ Vocazo ve Deepelynx kapalı kaynaklı; burada kod yok. Bu depo şunların açık
 
 <div align="center">
 
-© 2026 Deepelynx. Tüm hakları saklıdır.
+© 2025 Deepelynx. Tüm hakları saklıdır.
 
 </div>
