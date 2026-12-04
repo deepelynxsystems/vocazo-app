@@ -2,58 +2,92 @@
 
 <img src="assets/vocazo-icon.png" alt="Vocazo" width="96" />
 
-# Vocazo
+# Vocazo — a language coach that lives inside Deepelynx
 
-**No hearts. No locks. Learn a language through real-life scenes — 10 minutes a day.**
+**No hearts. No locks. Real-life scenes, 10 minutes a day.**
+And behind it: **Deepelynx — the AI that remembers you.**
 
-A language app built inside [Deepelynx](https://deepelynx.com), the AI that remembers you.
-
-[**Join the waitlist →**](https://deepelynx.com) · [Türkçe](README.tr.md)
+[**Get your invite card →**](https://deepelynx.com) · [Türkçe](README.tr.md)
 
 [![Deepelynx. All your apps. One AI.](https://img.youtube.com/vi/D3fWvwWxBO0/maxresdefault.jpg)](https://www.youtube.com/watch?v=D3fWvwWxBO0)
 
-*▶ Deepelynx in 90 seconds — the home of Vocazo*
+*▶ Deepelynx in 90 seconds*
 
 </div>
 
 ---
 
-## Why Vocazo
+## Vocazo is the window. Deepelynx is the house.
 
-Most language apps punish you for mistakes and lock lessons until you "earn" them. Vocazo doesn't.
+Vocazo is not a standalone app. It runs **inside Deepelynx** — one place for your messages, mail, plans, files and photos, with a single AI that you name once and that remembers you.
 
-- **No hearts.** Mistakes are part of learning. Your wrong answers go into your notebook so you can review them — you never get locked out.
-- **No locks.** The path suggests your next stop, but you can jump to any scene you want.
-- **Real-life scenes, not random sentences.** Introduce yourself, order at a café, buy a train ticket, check in at a hotel.
-- **10 minutes is enough.** Pick 5, 10, 15 or 20 minutes a day. Each session is short: remember, learn, speak.
+That is why Vocazo can do what a normal language app can't: your coach already knows you, it can pull words from your own week, and it can put a review session into your calendar or share your progress with a friend — always asking you first.
 
-## Languages
+---
 
-Learn any of these from any other:
+## Deepelynx in one picture
 
-🇹🇷 Turkish · 🇬🇧 English · 🇫🇷 French · 🇩🇪 German · 🇪🇸 Spanish
+```mermaid
+flowchart TB
+    AI(("Your AI<br/>(you name it, it remembers you)"))
 
-## How it works
+    AI --- Dechat["💬 Dechat<br/>messages"]
+    AI --- Demail["✉️ Demail<br/>mail"]
+    AI --- Deflow["⚡ Deflow<br/>plans & reminders"]
+    AI --- Deshare["🔗 Deshare<br/>files between devices & people"]
+    AI --- Galeri["🖼️ Galeri<br/>photos & media"]
+    AI --- Decode["⟨/⟩ Decode<br/>build your own apps"]
 
-1. **Pick your languages** — the one you know and the one you want to learn.
-2. **Pick your goal** — travel, work, school/exams, or just for fun — and your daily time.
-3. **Start from zero or find your level** with a quick placement.
-4. **Follow your path** — scenes grouped by level, starting at A1.
+    Decode --> Vocazo["🟧 Vocazo<br/>language coach"]
+    Decode --> Nutrila["Nutrila<br/>nutrition"]
+    Decode --> Vogma["Vogma<br/>brand name finder"]
 
-Every scene has four steps:
+    Vocazo -. "words from your week,<br/>review reminders" .-> Deflow
+    Vocazo -. "share progress<br/>(asks 'to whom?' first)" .-> Dechat
+```
 
-| Step | What you do |
+## The modules
+
+| Module | What it is |
 |---|---|
-| **Listen** | Hear the phrase, slow it down, or play it word by word. Read the meaning and a short *why* explanation. |
-| **Say** | Say it out loud and get pronunciation feedback — practice, not a test. |
-| **Build** | Put the sentence together yourself. |
-| **Live** | Use it in context. |
+| **Your AI (Atlas)** | The heart of Deepelynx. Give it a name, tell it once, and it remembers. It sees across your modules — today's plans, your mail, your messages — and acts on them with your permission: set a reminder, draft a mail, send a file, write a message. Its memory is visible and editable: delete a note and it's gone. |
+| **Dechat** | Messaging. Chats with people — and the place where apps hand things to you: a shared summary, an invite to join an app, a draft you approve before it's sent. |
+| **Demail** | Mail, with the AI at your side for drafts and triage. Apps can ask to read narrow slices (for example, receipts) — never your whole inbox. |
+| **Deflow** | Plans, tasks and reminders. Your AI and your apps can add tasks to it, and read what's on your plate this week. |
+| **Deshare** | Move files between your own devices and with other people, with shared rooms that update live. |
+| **Galeri** | Your photos and media in one place, connected to the rest of Deepelynx. |
+| **Decode** | Describe an app in plain words and it gets built — no coding. The app runs inside Deepelynx and can use its features: AI, photo reading, voice, Deflow, Dechat, and live shared rooms with friends. Publish it to the Library so others can open it. |
 
-Plus:
+## How the modules talk to each other
 
-- **Review** — spaced repetition brings words back right before you forget them.
-- **Speak with AI** — short conversations (café, hotel, pharmacy…). Slow it down, ask for a hint, or switch to your own language when you're stuck.
-- **Progress** — daily goals and your estimated level.
+Everything in Deepelynx is connected — but **nothing moves without you**.
+
+- **One AI across everything.** You don't re-introduce yourself in every app. What you tell your AI once is available everywhere it's useful.
+- **Apps ask before they touch anything.** When an app wants to use the AI, read your Deflow, or share to Dechat, Deepelynx shows a clear permission prompt: *Deny · This time · Always allow.*
+- **"To whom?" before sending.** Anything that goes to another person through Dechat or Demail asks for the recipient first and lands as a draft you approve.
+- **Apps run in a closed box.** Every Decode app runs in an isolated sandbox. It can't read your other data, can't load outside code, and can't send your data anywhere you haven't allowed.
+- **Shared rooms.** Decode apps can open a live room with friends you invite through Dechat — everyone sees changes instantly, only invited people can join.
+
+## Vocazo, built on top of all this
+
+| Vocazo feature | Deepelynx part behind it |
+|---|---|
+| A coach that is *your* AI, not a mascot | Your AI (Atlas) |
+| Practice conversations with explanations | Deepelynx AI, inside Decode |
+| Hear every phrase, slow it down, speak and get feedback | Deepelynx voice (speech in & out) |
+| Words from your own week | Deflow (with your permission) |
+| Review sessions as reminders | Deflow |
+| Share your progress with a friend | Dechat ("to whom?" first) |
+| Your progress follows you across devices | Your Deepelynx account |
+
+### What Vocazo itself feels like
+
+- **No hearts.** Mistakes go into your notebook with the *why* — you never get locked out.
+- **No locks.** The path suggests the next stop; you can jump anywhere.
+- **Real-life scenes:** introduce yourself, order at a café, buy a train ticket, check in at a hotel.
+- **Four steps per scene:** Listen → Say → Build → Live.
+- **5 languages, any direction:** 🇹🇷 Turkish · 🇬🇧 English · 🇫🇷 French · 🇩🇪 German · 🇪🇸 Spanish.
+- **Pick your goal and pace:** travel, work, school or fun — 5, 10, 15 or 20 minutes a day. Start from zero or find your level.
 
 ## Screenshots
 
@@ -61,19 +95,15 @@ Plus:
 |---|---|---|---|
 | ![](assets/screen-languages.png) | ![](assets/screen-today.png) | ![](assets/screen-scene.png) | ![](assets/screen-speak.png) |
 
-## Built with Decode
-
-Vocazo is one of the flagship apps of **Decode**, the Deepelynx module where you describe an app in plain words and it gets built — no coding needed. Apps run inside Deepelynx and can use its features: AI, voice, reminders, shared rooms with friends.
-
 ## Get access
 
 Deepelynx is in **invite-only early access**.
 
 👉 **[Get your invite card at deepelynx.com](https://deepelynx.com)**
 
-## This repository
+## About this repository
 
-Vocazo is closed-source; its code is not in this repo. This repo is the public home for:
+Vocazo and Deepelynx are closed-source; no code lives here. This repo is the public home for:
 
 - **Feedback & bug reports** — open an [issue](../../issues).
 - **Next language vote** — tell us which language should come next in [Discussions](../../discussions).

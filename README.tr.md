@@ -2,68 +2,98 @@
 
 <img src="assets/vocazo-icon.png" alt="Vocazo" width="96" />
 
-# Vocazo
+# Vocazo — Deepelynx'in içinde yaşayan dil koçu
 
-**Kalp yok. Kilit yok. Gerçek hayat sahneleriyle dil öğren — günde 10 dakika.**
+**Kalp yok. Kilit yok. Gerçek hayat sahneleri, günde 10 dakika.**
+Ve arkasında: **Deepelynx — seni hatırlayan yapay zekâ.**
 
-Seni hatırlayan yapay zekâ [Deepelynx](https://deepelynx.com)'in içinde yapılmış bir dil uygulaması.
-
-[**Bekleme listesine katıl →**](https://deepelynx.com) · [English](README.md)
+[**Davet kartını al →**](https://deepelynx.com) · [English](README.md)
 
 [![Deepelynx. All your apps. One AI.](https://img.youtube.com/vi/D3fWvwWxBO0/maxresdefault.jpg)](https://www.youtube.com/watch?v=D3fWvwWxBO0)
 
-*▶ 90 saniyede Deepelynx — Vocazo'nun evi*
+*▶ 90 saniyede Deepelynx*
 
 </div>
 
 ---
 
-## Neden Vocazo
+## Vocazo pencere, Deepelynx ev.
 
-Çoğu dil uygulaması hata yaptığında seni cezalandırır, dersleri "hak edene" kadar kilitler. Vocazo bunu yapmaz.
+Vocazo tek başına bir uygulama değil, **Deepelynx'in içinde** çalışıyor. Deepelynx; mesajların, maillerin, planların, dosyaların ve fotoğrafların için tek bir yer. Hepsinin başında, bir kere isim verdiğin ve seni hatırlayan tek bir yapay zekâ var.
 
-- **Kalp yok.** Hata yapmak öğrenmenin parçası. Yanlışların nedeniyle birlikte deftere düşer, sonra tekrar edersin. Asla dışarıda kalmazsın.
-- **Kilit yok.** Yol haritası sıradaki durağı önerir ama istediğin sahneye atlayabilirsin.
-- **Rastgele cümleler değil, gerçek hayat sahneleri.** Kendini tanıt, kafede sipariş ver, tren bileti al, otele giriş yap.
-- **10 dakika yeter.** Günde 5, 10, 15 ya da 20 dakika seç. Her oturum kısa: hatırla, öğren, konuş.
+Vocazo bu yüzden sıradan bir dil uygulamasının yapamadığını yapabiliyor: koçun seni zaten tanıyor, kelimeleri kendi haftandan çekebiliyor, tekrar oturumunu planına ekleyebiliyor ya da ilerlemeni bir arkadaşınla paylaşabiliyor. Her seferinde önce sana sorarak.
 
-## Diller
+---
 
-Bu dillerin herhangi birinden diğerini öğren:
+## Tek resimde Deepelynx
 
-🇹🇷 Türkçe · 🇬🇧 İngilizce · 🇫🇷 Fransızca · 🇩🇪 Almanca · 🇪🇸 İspanyolca
+```mermaid
+flowchart TB
+    AI(("Senin AI'ın<br/>(adını sen koyarsın, seni hatırlar)"))
 
-## Nasıl çalışır
+    AI --- Dechat["💬 Dechat<br/>mesajlar"]
+    AI --- Demail["✉️ Demail<br/>mail"]
+    AI --- Deflow["⚡ Deflow<br/>planlar ve hatırlatmalar"]
+    AI --- Deshare["🔗 Deshare<br/>cihazlar ve kişiler arası dosya"]
+    AI --- Galeri["🖼️ Galeri<br/>fotoğraf ve medya"]
+    AI --- Decode["⟨/⟩ Decode<br/>kendi uygulamanı yap"]
 
-1. **Dillerini seç:** bildiğin dil ve öğrenmek istediğin dil.
-2. **Amacını seç:** seyahat, iş, okul/sınav ya da keyif; günlük süreni belirle.
-3. **Sıfırdan başla ya da seviyeni bul:** kısa bir seviye belirleme ile.
-4. **Yol haritanı takip et:** A1'den başlayan, seviyelere ayrılmış sahneler.
+    Decode --> Vocazo["🟧 Vocazo<br/>dil koçu"]
+    Decode --> Nutrila["Nutrila<br/>beslenme"]
+    Decode --> Vogma["Vogma<br/>marka adı bulucu"]
 
-Her sahne dört adımdan oluşur:
+    Vocazo -. "haftandan kelimeler,<br/>tekrar hatırlatmaları" .-> Deflow
+    Vocazo -. "ilerlemeni paylaş<br/>(önce 'kime?' sorar)" .-> Dechat
+```
 
-| Adım | Ne yaparsın |
+## Modüller
+
+| Modül | Ne işe yarar |
 |---|---|
-| **Duy** | İfadeyi dinle, yavaşlat ya da kelime kelime çal. Anlamını ve kısa bir *neden* açıklamasını oku. |
-| **Söyle** | Sesli söyle, telaffuz geri bildirimi al. Sınav değil, pratik. |
-| **Kur** | Cümleyi kendin kur. |
-| **Yaşa** | Bağlamı içinde kullan. |
+| **Senin AI'ın (Atlas)** | Deepelynx'in kalbi. Ona bir isim ver, bir kere anlat, hatırlasın. Modüllerinin hepsini görür (bugünkü planların, maillerin, mesajların) ve izin verdiğinde harekete geçer: hatırlatma kurar, mail taslağı hazırlar, dosya gönderir, mesaj yazar. Hafızası görünür ve düzenlenebilir: bir notu silersen gider. |
+| **Dechat** | Mesajlaşma. İnsanlarla sohbetlerin burada; uygulamaların sana bir şey ilettiği yer de burası: paylaşılan bir özet, bir uygulamaya katılma daveti, gönderilmeden önce senin onayladığın bir taslak. |
+| **Demail** | Yanında yapay zekâyla mail: taslaklar ve ayıklama. Uygulamalar sadece dar bir kısmı (örneğin fişleri) okumak için izin isteyebilir; gelen kutunun tamamını asla. |
+| **Deflow** | Planlar, görevler ve hatırlatmalar. AI'ın ve uygulamaların buraya görev ekleyebilir, bu haftanın işlerini okuyabilir. |
+| **Deshare** | Kendi cihazların arasında ve başka insanlarla dosya taşı; anında güncellenen ortak odalarla. |
+| **Galeri** | Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlantılı. |
+| **Decode** | Bir uygulamayı sade cümlelerle anlat, senin için kurulsun; kod bilmene gerek yok. Uygulama Deepelynx'in içinde çalışır ve onun yeteneklerini kullanabilir: yapay zekâ, fotoğraf okuma, ses, Deflow, Dechat ve arkadaşlarınla anlık ortak odalar. Kütüphane'de yayınla, başkaları da açsın. |
 
-Ayrıca:
+## Modüller birbiriyle nasıl konuşur
 
-- **Tekrar:** Aralıklı tekrar, kelimeleri tam unutmak üzereyken geri getirir.
-- **AI ile konuş:** Kısa konuşmalar (kafe, otel, eczane…). Yavaşlat, ipucu iste ya da takıldığında kendi dilinde söyle.
-- **İlerleme:** Günlük hedefler ve tahmini seviyen.
+Deepelynx'te her şey birbirine bağlı, ama **sen olmadan hiçbir şey hareket etmez**.
+
+- **Her şeyin üstünde tek AI.** Her uygulamada kendini yeniden tanıtmazsın. AI'ına bir kere anlattığın şey, işe yarayacağı her yerde hazırdır.
+- **Uygulamalar dokunmadan önce sorar.** Bir uygulama AI'ı kullanmak, Deflow'unu okumak ya da Dechat'e paylaşmak istediğinde Deepelynx net bir izin penceresi gösterir: *Reddet · Bu sefer · Her zaman izin ver.*
+- **Göndermeden önce "Kime?".** Dechat ya da Demail üzerinden başka birine gidecek her şey önce alıcıyı sorar ve senin onaylayacağın bir taslak olarak düşer.
+- **Uygulamalar kapalı kutuda çalışır.** Her Decode uygulaması yalıtılmış bir alanda çalışır. Diğer verilerini okuyamaz, dışarıdan kod yükleyemez, verini izin vermediğin bir yere gönderemez.
+- **Ortak odalar.** Decode uygulamaları, Dechat'ten davet ettiğin arkadaşlarınla canlı bir oda açabilir. Değişiklikleri herkes anında görür, sadece davet edilenler katılabilir.
+
+## Vocazo, bunların üstüne kurulu
+
+| Vocazo özelliği | Arkasındaki Deepelynx parçası |
+|---|---|
+| Bir maskot değil, *senin* AI'ın olan bir koç | Senin AI'ın (Atlas) |
+| Açıklamalı konuşma pratiği | Decode içindeki Deepelynx yapay zekâsı |
+| Her ifadeyi dinle, yavaşlat, söyle ve geri bildirim al | Deepelynx sesi (konuşma tanıma ve seslendirme) |
+| Kendi haftandan kelimeler | Deflow (iznin ile) |
+| Hatırlatma olarak tekrar oturumları | Deflow |
+| İlerlemeni bir arkadaşınla paylaş | Dechat (önce "kime?") |
+| İlerlemen cihazdan cihaza seninle gelir | Deepelynx hesabın |
+
+### Vocazo'nun kendisi nasıl hissettirir
+
+- **Kalp yok.** Hatalar nedeniyle birlikte deftere düşer, asla dışarıda kalmazsın.
+- **Kilit yok.** Yol haritası sıradaki durağı önerir, istediğin yere atlayabilirsin.
+- **Gerçek hayat sahneleri:** kendini tanıt, kafede sipariş ver, tren bileti al, otele giriş yap.
+- **Her sahnede dört adım:** Duy → Söyle → Kur → Yaşa.
+- **5 dil, her yöne:** 🇹🇷 Türkçe · 🇬🇧 İngilizce · 🇫🇷 Fransızca · 🇩🇪 Almanca · 🇪🇸 İspanyolca.
+- **Amacını ve temponu seç:** seyahat, iş, okul ya da keyif; günde 5, 10, 15 ya da 20 dakika. Sıfırdan başla ya da seviyeni bul.
 
 ## Ekran görüntüleri
 
 | Dil seçimi | Bugün | Bir sahne | AI ile konuş |
 |---|---|---|---|
-| ![](assets/screen-languages.png) | ![](assets/screen-today.png) | ![](assets/screen-scene.png) | ![](assets/screen-speak.png) |
-
-## Decode ile yapıldı
-
-Vocazo, **Decode**'un amiral uygulamalarından biri. Decode, Deepelynx'te bir uygulamayı sade cümlelerle anlattığında onu senin için kuran modül; kod bilmene gerek yok. Uygulamalar Deepelynx'in içinde çalışır ve onun yeteneklerini kullanabilir: yapay zekâ, ses, hatırlatmalar, arkadaşlarınla ortak odalar.
+| ![](assets/screen-languages-tr.png) | ![](assets/screen-today-tr.png) | ![](assets/screen-scene-tr.png) | ![](assets/screen-speak-tr.png) |
 
 ## Erişim
 
@@ -71,9 +101,9 @@ Deepelynx şu an **davetle erken erişimde**.
 
 👉 **[Davet kartını deepelynx.com'dan al](https://deepelynx.com)**
 
-## Bu depo
+## Bu depo hakkında
 
-Vocazo kapalı kaynaklı bir uygulama; kodu bu depoda yok. Bu depo şunların açık evi:
+Vocazo ve Deepelynx kapalı kaynaklı; burada kod yok. Bu depo şunların açık evi:
 
 - **Geri bildirim ve hata bildirimi:** bir [issue](../../issues) aç.
 - **Sıradaki dil oylaması:** hangi dilin gelmesini istediğini [Discussions](../../discussions)'da yaz.
