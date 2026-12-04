@@ -19,7 +19,7 @@ And behind it: **Deepelynx — the AI that remembers you.**
 
 ## Vocazo is the window. Deepelynx is the house.
 
-Vocazo is not a standalone app. It runs **inside Deepelynx** — one place for your messages, mail, plans, files and photos, with a single AI that you name once and that remembers you.
+Vocazo is not a standalone app. It is part of the **app family that comes with Deepelynx** — one place for your messages, mail, plans, files and photos, with a single AI that you name yourself and that remembers you.
 
 That is why Vocazo can do what a normal language app can't: your coach already knows you, it can pull words from your own week, and it can put a review session into your calendar or share your progress with a friend — always asking you first.
 
@@ -38,9 +38,12 @@ flowchart TB
     AI --- Galeri["🖼️ Galeri<br/>photos & media"]
     AI --- Decode["⟨/⟩ Decode<br/>build your own apps"]
 
-    Decode --> Vocazo["🟧 Vocazo<br/>language coach"]
-    Decode --> Nutrila["Nutrila<br/>nutrition"]
-    Decode --> Vogma["Vogma<br/>brand name finder"]
+    subgraph Family["Deepelynx app family — included"]
+        Vocazo["🟧 Vocazo<br/>language coach"]
+        Nutrila["Nutrila<br/>nutrition"]
+        Vogma["Vogma<br/>brand name finder"]
+    end
+    Decode --> Family
 
     Vocazo -. "words from your week,<br/>review reminders" .-> Deflow
     Vocazo -. "share progress<br/>(asks 'to whom?' first)" .-> Dechat
@@ -50,13 +53,13 @@ flowchart TB
 
 | Module | What it is |
 |---|---|
-| **Your AI (Atlas)** | The heart of Deepelynx. Give it a name, tell it once, and it remembers. It sees across your modules — today's plans, your mail, your messages — and acts on them with your permission: set a reminder, draft a mail, send a file, write a message. Its memory is visible and editable: delete a note and it's gone. |
+| **Your AI** | The heart of Deepelynx. You choose its name — every user names their own. Tell it once, and it remembers. It sees across your modules — today's plans, your mail, your messages — and acts on them with your permission: set a reminder, draft a mail, send a file, write a message. Its memory is visible and editable: delete a note and it's gone. |
 | **Dechat** | Messaging. Chats with people — and the place where apps hand things to you: a shared summary, an invite to join an app, a draft you approve before it's sent. |
 | **Demail** | Mail, with the AI at your side for drafts and triage. Apps can ask to read narrow slices (for example, receipts) — never your whole inbox. |
 | **Deflow** | Plans, tasks and reminders. Your AI and your apps can add tasks to it, and read what's on your plate this week. |
 | **Deshare** | Move files between your own devices and with other people, with shared rooms that update live. |
 | **Galeri** | Your photos and media in one place, connected to the rest of Deepelynx. |
-| **Decode** | Describe an app in plain words and it gets built — no coding. The app runs inside Deepelynx and can use its features: AI, photo reading, voice, Deflow, Dechat, and live shared rooms with friends. Publish it to the Library so others can open it. |
+| **Decode** | Home of the Deepelynx app family. Comes with ready-made apps — **Vocazo** (language coach), **Nutrila** (nutrition), **Vogma** (brand name finder) — and lets you build your own: describe an app in plain words and it gets built, no coding. Apps run inside Deepelynx and can use its features: AI, photo reading, voice, Deflow, Dechat, and live shared rooms with friends. Publish yours to the Library so others can open it. |
 
 ## How the modules talk to each other
 
@@ -72,7 +75,7 @@ Everything in Deepelynx is connected — but **nothing moves without you**.
 
 | Vocazo feature | Deepelynx part behind it |
 |---|---|
-| A coach that is *your* AI, not a mascot | Your AI (Atlas) |
+| A coach that is *your* AI — with the name you gave it — not a mascot | Your AI |
 | Practice conversations with explanations | Deepelynx AI, inside Decode |
 | Hear every phrase, slow it down, speak and get feedback | Deepelynx voice (speech in & out) |
 | Words from your own week | Deflow (with your permission) |

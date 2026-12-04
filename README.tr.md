@@ -19,7 +19,7 @@ Ve arkasında: **Deepelynx — seni hatırlayan yapay zekâ.**
 
 ## Vocazo pencere, Deepelynx ev.
 
-Vocazo tek başına bir uygulama değil, **Deepelynx'in içinde** çalışıyor. Deepelynx; mesajların, maillerin, planların, dosyaların ve fotoğrafların için tek bir yer. Hepsinin başında, bir kere isim verdiğin ve seni hatırlayan tek bir yapay zekâ var.
+Vocazo tek başına bir uygulama değil, **Deepelynx'le birlikte gelen uygulama ailesinin** bir üyesi. Deepelynx; mesajların, maillerin, planların, dosyaların ve fotoğrafların için tek bir yer. Hepsinin başında, adını senin koyduğun ve seni hatırlayan tek bir yapay zekâ var.
 
 Vocazo bu yüzden sıradan bir dil uygulamasının yapamadığını yapabiliyor: koçun seni zaten tanıyor, kelimeleri kendi haftandan çekebiliyor, tekrar oturumunu planına ekleyebiliyor ya da ilerlemeni bir arkadaşınla paylaşabiliyor. Her seferinde önce sana sorarak.
 
@@ -38,9 +38,12 @@ flowchart TB
     AI --- Galeri["🖼️ Galeri<br/>fotoğraf ve medya"]
     AI --- Decode["⟨/⟩ Decode<br/>kendi uygulamanı yap"]
 
-    Decode --> Vocazo["🟧 Vocazo<br/>dil koçu"]
-    Decode --> Nutrila["Nutrila<br/>beslenme"]
-    Decode --> Vogma["Vogma<br/>marka adı bulucu"]
+    subgraph Aile["Deepelynx uygulama ailesi — hazır gelir"]
+        Vocazo["🟧 Vocazo<br/>dil koçu"]
+        Nutrila["Nutrila<br/>beslenme"]
+        Vogma["Vogma<br/>marka adı bulucu"]
+    end
+    Decode --> Aile
 
     Vocazo -. "haftandan kelimeler,<br/>tekrar hatırlatmaları" .-> Deflow
     Vocazo -. "ilerlemeni paylaş<br/>(önce 'kime?' sorar)" .-> Dechat
@@ -50,13 +53,13 @@ flowchart TB
 
 | Modül | Ne işe yarar |
 |---|---|
-| **Senin AI'ın (Atlas)** | Deepelynx'in kalbi. Ona bir isim ver, bir kere anlat, hatırlasın. Modüllerinin hepsini görür (bugünkü planların, maillerin, mesajların) ve izin verdiğinde harekete geçer: hatırlatma kurar, mail taslağı hazırlar, dosya gönderir, mesaj yazar. Hafızası görünür ve düzenlenebilir: bir notu silersen gider. |
+| **Senin AI'ın** | Deepelynx'in kalbi. Adını sen koyarsın; her kullanıcı kendi AI'ına kendi ismini verir. Bir kere anlat, hatırlasın. Modüllerinin hepsini görür (bugünkü planların, maillerin, mesajların) ve izin verdiğinde harekete geçer: hatırlatma kurar, mail taslağı hazırlar, dosya gönderir, mesaj yazar. Hafızası görünür ve düzenlenebilir: bir notu silersen gider. |
 | **Dechat** | Mesajlaşma. İnsanlarla sohbetlerin burada; uygulamaların sana bir şey ilettiği yer de burası: paylaşılan bir özet, bir uygulamaya katılma daveti, gönderilmeden önce senin onayladığın bir taslak. |
 | **Demail** | Yanında yapay zekâyla mail: taslaklar ve ayıklama. Uygulamalar sadece dar bir kısmı (örneğin fişleri) okumak için izin isteyebilir; gelen kutunun tamamını asla. |
 | **Deflow** | Planlar, görevler ve hatırlatmalar. AI'ın ve uygulamaların buraya görev ekleyebilir, bu haftanın işlerini okuyabilir. |
 | **Deshare** | Kendi cihazların arasında ve başka insanlarla dosya taşı; anında güncellenen ortak odalarla. |
 | **Galeri** | Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlantılı. |
-| **Decode** | Bir uygulamayı sade cümlelerle anlat, senin için kurulsun; kod bilmene gerek yok. Uygulama Deepelynx'in içinde çalışır ve onun yeteneklerini kullanabilir: yapay zekâ, fotoğraf okuma, ses, Deflow, Dechat ve arkadaşlarınla anlık ortak odalar. Kütüphane'de yayınla, başkaları da açsın. |
+| **Decode** | Deepelynx uygulama ailesinin evi. Hazır uygulamalarla gelir: **Vocazo** (dil koçu), **Nutrila** (beslenme), **Vogma** (marka adı bulucu). Kendi uygulamanı da yapabilirsin: sade cümlelerle anlat, senin için kurulsun; kod bilmene gerek yok. Uygulamalar Deepelynx'in içinde çalışır ve onun yeteneklerini kullanabilir: yapay zekâ, fotoğraf okuma, ses, Deflow, Dechat ve arkadaşlarınla anlık ortak odalar. Kendi uygulamanı Kütüphane'de yayınla, başkaları da açsın. |
 
 ## Modüller birbiriyle nasıl konuşur
 
@@ -72,7 +75,7 @@ Deepelynx'te her şey birbirine bağlı, ama **sen olmadan hiçbir şey hareket 
 
 | Vocazo özelliği | Arkasındaki Deepelynx parçası |
 |---|---|
-| Bir maskot değil, *senin* AI'ın olan bir koç | Senin AI'ın (Atlas) |
+| Bir maskot değil, *senin* AI'ın olan, ona verdiğin isimle konuşan bir koç | Senin AI'ın |
 | Açıklamalı konuşma pratiği | Decode içindeki Deepelynx yapay zekâsı |
 | Her ifadeyi dinle, yavaşlat, söyle ve geri bildirim al | Deepelynx sesi (konuşma tanıma ve seslendirme) |
 | Kendi haftandan kelimeler | Deflow (iznin ile) |
