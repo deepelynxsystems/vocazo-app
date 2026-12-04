@@ -36,7 +36,7 @@ flowchart TB
     AI --- Deflow["⚡ Deflow<br/>plans & reminders"]
     AI --- Deshare["🔗 Deshare<br/>files between devices & people"]
     AI --- Galeri["🖼️ Galeri<br/>photos & media"]
-    AI --- Decode["⟨/⟩ Decode<br/>build your own apps"]
+    AI --- Decode["⟨/⟩ Decode<br/>home of the app family"]
 
     subgraph Family["Deepelynx app family — included"]
         Vocazo["🟧 Vocazo<br/>language coach"]
@@ -59,7 +59,7 @@ flowchart TB
 | **Deflow** | Plans, tasks and reminders. Your AI and your apps can add tasks to it, and read what's on your plate this week. |
 | **Deshare** | Move files between your own devices and with other people, with shared rooms that update live. |
 | **Galeri** | Your photos and media in one place, connected to the rest of Deepelynx. |
-| **Decode** | Home of the Deepelynx app family. Comes with ready-made apps — **Vocazo** (language coach), **Nutrila** (nutrition), **Vogma** (brand name finder) — and lets you build your own: describe an app in plain words and it gets built, no coding. Apps run inside Deepelynx and can use its features: AI, photo reading, voice, Deflow, Dechat, and live shared rooms with friends. Publish yours to the Library so others can open it. |
+| **Decode** | Home of the Deepelynx app family. Comes with ready-made apps — **Vocazo** (language coach), **Nutrila** (nutrition), **Vogma** (brand name finder) — that run inside Deepelynx and use its features: AI, voice, Deflow and Dechat. Building your own apps by describing them in plain words is coming next. |
 
 ## How the modules talk to each other
 
@@ -69,13 +69,12 @@ Everything in Deepelynx is connected — but **nothing moves without you**.
 - **Apps ask before they touch anything.** When an app wants to use the AI, read your Deflow, or share to Dechat, Deepelynx shows a clear permission prompt: *Deny · This time · Always allow.*
 - **"To whom?" before sending.** Anything that goes to another person through Dechat or Demail asks for the recipient first and lands as a draft you approve.
 - **Apps run in a closed box.** Every Decode app runs in an isolated sandbox. It can't read your other data, can't load outside code, and can't send your data anywhere you haven't allowed.
-- **Shared rooms.** Decode apps can open a live room with friends you invite through Dechat — everyone sees changes instantly, only invited people can join.
 
 ## Vocazo, built on top of all this
 
 | Vocazo feature | Deepelynx part behind it |
 |---|---|
-| A coach that is *your* AI — with the name you gave it — not a mascot | Your AI |
+| A coach powered by the Deepelynx AI — not a mascot | Deepelynx AI |
 | Practice conversations with explanations | Deepelynx AI, inside Decode |
 | Hear every phrase, slow it down, speak and get feedback | Deepelynx voice (speech in & out) |
 | Words from your own week | Deflow (with your permission) |

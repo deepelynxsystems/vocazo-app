@@ -36,7 +36,7 @@ flowchart TB
     AI --- Deflow["⚡ Deflow<br/>planlar ve hatırlatmalar"]
     AI --- Deshare["🔗 Deshare<br/>cihazlar ve kişiler arası dosya"]
     AI --- Galeri["🖼️ Galeri<br/>fotoğraf ve medya"]
-    AI --- Decode["⟨/⟩ Decode<br/>kendi uygulamanı yap"]
+    AI --- Decode["⟨/⟩ Decode<br/>uygulama ailesinin evi"]
 
     subgraph Aile["Deepelynx uygulama ailesi — hazır gelir"]
         Vocazo["🟧 Vocazo<br/>dil koçu"]
@@ -59,7 +59,7 @@ flowchart TB
 | **Deflow** | Planlar, görevler ve hatırlatmalar. AI'ın ve uygulamaların buraya görev ekleyebilir, bu haftanın işlerini okuyabilir. |
 | **Deshare** | Kendi cihazların arasında ve başka insanlarla dosya taşı; anında güncellenen ortak odalarla. |
 | **Galeri** | Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlantılı. |
-| **Decode** | Deepelynx uygulama ailesinin evi. Hazır uygulamalarla gelir: **Vocazo** (dil koçu), **Nutrila** (beslenme), **Vogma** (marka adı bulucu). Kendi uygulamanı da yapabilirsin: sade cümlelerle anlat, senin için kurulsun; kod bilmene gerek yok. Uygulamalar Deepelynx'in içinde çalışır ve onun yeteneklerini kullanabilir: yapay zekâ, fotoğraf okuma, ses, Deflow, Dechat ve arkadaşlarınla anlık ortak odalar. Kendi uygulamanı Kütüphane'de yayınla, başkaları da açsın. |
+| **Decode** | Deepelynx uygulama ailesinin evi. Hazır uygulamalarla gelir: **Vocazo** (dil koçu), **Nutrila** (beslenme), **Vogma** (marka adı bulucu). Bu uygulamalar Deepelynx'in içinde çalışır ve onun yeteneklerini kullanır: yapay zekâ, ses, Deflow ve Dechat. Sade cümlelerle anlatarak kendi uygulamanı kurmak sıradaki adım. |
 
 ## Modüller birbiriyle nasıl konuşur
 
@@ -69,13 +69,12 @@ Deepelynx'te her şey birbirine bağlı, ama **sen olmadan hiçbir şey hareket 
 - **Uygulamalar dokunmadan önce sorar.** Bir uygulama AI'ı kullanmak, Deflow'unu okumak ya da Dechat'e paylaşmak istediğinde Deepelynx net bir izin penceresi gösterir: *Reddet · Bu sefer · Her zaman izin ver.*
 - **Göndermeden önce "Kime?".** Dechat ya da Demail üzerinden başka birine gidecek her şey önce alıcıyı sorar ve senin onaylayacağın bir taslak olarak düşer.
 - **Uygulamalar kapalı kutuda çalışır.** Her Decode uygulaması yalıtılmış bir alanda çalışır. Diğer verilerini okuyamaz, dışarıdan kod yükleyemez, verini izin vermediğin bir yere gönderemez.
-- **Ortak odalar.** Decode uygulamaları, Dechat'ten davet ettiğin arkadaşlarınla canlı bir oda açabilir. Değişiklikleri herkes anında görür, sadece davet edilenler katılabilir.
 
 ## Vocazo, bunların üstüne kurulu
 
 | Vocazo özelliği | Arkasındaki Deepelynx parçası |
 |---|---|
-| Bir maskot değil, *senin* AI'ın olan, ona verdiğin isimle konuşan bir koç | Senin AI'ın |
+| Maskot değil, Deepelynx yapay zekâsıyla çalışan bir koç | Deepelynx AI |
 | Açıklamalı konuşma pratiği | Decode içindeki Deepelynx yapay zekâsı |
 | Her ifadeyi dinle, yavaşlat, söyle ve geri bildirim al | Deepelynx sesi (konuşma tanıma ve seslendirme) |
 | Kendi haftandan kelimeler | Deflow (iznin ile) |
