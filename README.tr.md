@@ -101,6 +101,8 @@ Deepelynx'te her şey birbirine bağlı, ama **sen olmadan hiçbir şey hareket 
 
 Deepelynx şu an **davetle erken erişimde**.
 
+**Plana göre diller:** Plus: en fazla 4 dil · Premium: en fazla 10 · Pro ve Ultra: Vocazo'daki tüm diller.
+
 👉 **[Davet kartını deepelynx.com'dan al](https://deepelynx.com)**
 
 ## Bu depo hakkında
