@@ -50,15 +50,16 @@ flowchart TB
 
 ## Modüller
 
-| Modül | Ne işe yarar |
+| | |
 |---|---|
-| **Senin AI'ın** | Deepelynx'in kalbi. Adını sen koyarsın; her kullanıcı kendi AI'ına kendi ismini verir. Bir kere anlat, hatırlasın. Modüllerinin hepsini görür (bugünkü planların, maillerin, mesajların) ve izin verdiğinde harekete geçer: hatırlatma kurar, mail taslağı hazırlar, dosya gönderir, mesaj yazar. Hafızası görünür ve düzenlenebilir: bir notu silersen gider. |
-| **Dechat** | Mesajlaşma. İnsanlarla sohbetlerin burada; uygulamaların sana bir şey ilettiği yer de burası: paylaşılan bir özet, bir uygulamaya katılma daveti, gönderilmeden önce senin onayladığın bir taslak. |
-| **Demail** | Yanında yapay zekâyla mail: taslaklar ve ayıklama. Uygulamalar dar bir kısmı (örneğin fişleri) okumak için, yalnızca senin izninle, izin isteyebilir. |
-| **Deflow** | Planlar, görevler ve hatırlatmalar. AI'ın ve uygulamaların buraya görev ekleyebilir, bu haftanın işlerini okuyabilir. |
-| **Deshare** | Kendi cihazların arasında ve başka insanlarla dosya taşı; anında güncellenen ortak odalarla. |
-| **Galeri** | Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlantılı. |
-| **Decode** | Sade cümlelerle anlatarak bir fikirden uygulama kur. Geliştiriliyor. |
+| ✦ **Senin AI'ın** | **Adını sen koyarsın. Seni hatırlar.**<br/>Bir kere anlat, her uygulama bilsin. Planlarını, maillerini ve mesajlarını görür; sen demeden harekete geçmez. Hafızasını okuyabilir, düzenleyebilir, silebilirsin. |
+| 💬 **Dechat** | **İnsanların ve uygulamalarının sana ulaştığı yer.**<br/>Arkadaşlarınla sohbetler; paylaşılan özetler, uygulama davetleri ve onayını bekleyen taslaklar. |
+| ✉️ **Demail** | **Yanında yazan biriyle mail.**<br/>AI'ınla taslak ve ayıklama. Uygulamalar dar bir kısmı (örneğin fişleri) yalnızca senin izninle isteyebilir. |
+| ⚡ **Deflow** | **Haftan tek bir yerde.**<br/>AI'ının ve uygulamalarının iznin ile ekleyebildiği planlar, görevler ve hatırlatmalar. |
+| 🔗 **Deshare** | **Her dosya. Her cihaz. Herkes.**<br/>Kendi cihazların arasında ve başka insanlarla, anında güncellenen odalarda dosya taşı. |
+| 🖼️ **Galeri** | **Her fotoğraf, bağlantılı.**<br/>Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlı. |
+| ⟨/⟩ **Decode** | **Fikirden uygulamaya.**<br/>Uygulamanı sade cümlelerle anlat, Decode kursun. Geliştiriliyor. |
+| 🟧 **Vocazo · Nutrila** | **Seni zaten tanıyan uygulamalar.**<br/>İlk günden hazır bir dil koçu ve bir beslenme uygulaması. Deepelynx yapay zekâsını, sesini, Deflow'u ve Dechat'i kullanırlar; her seferinde önce sorarak. |
 
 ## Modüller birbiriyle nasıl konuşur
 

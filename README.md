@@ -50,15 +50,16 @@ flowchart TB
 
 ## The modules
 
-| Module | What it is |
+| | |
 |---|---|
-| **Your AI** | The heart of Deepelynx. You choose its name — every user names their own. Tell it once, and it remembers. It sees across your modules — today's plans, your mail, your messages — and acts on them with your permission: set a reminder, draft a mail, send a file, write a message. Its memory is visible and editable: delete a note and it's gone. |
-| **Dechat** | Messaging. Chats with people — and the place where apps hand things to you: a shared summary, an invite to join an app, a draft you approve before it's sent. |
-| **Demail** | Mail, with the AI at your side for drafts and triage. Apps can ask to read a narrow slice (for example, receipts), only with your permission. |
-| **Deflow** | Plans, tasks and reminders. Your AI and your apps can add tasks to it, and read what's on your plate this week. |
-| **Deshare** | Move files between your own devices and with other people, with shared rooms that update live. |
-| **Galeri** | Your photos and media in one place, connected to the rest of Deepelynx. |
-| **Decode** | Turn an idea into an app by describing it in plain words. In development. |
+| ✦ **Your AI** | **Named by you. Remembers you.**<br/>Tell it once and every app knows. It sees your plans, mail and messages, and acts only when you say so. Its memory is yours to read, edit and delete. |
+| 💬 **Dechat** | **Where people — and your apps — reach you.**<br/>Chats with friends, plus shared summaries, app invites and drafts that wait for your OK. |
+| ✉️ **Demail** | **Mail, with a writer at your side.**<br/>Drafts and triage with your AI. Apps can ask for a narrow slice, like receipts — only with your permission. |
+| ⚡ **Deflow** | **Your week, in one place.**<br/>Plans, tasks and reminders that your AI and your apps can add to, with your permission. |
+| 🔗 **Deshare** | **Any file. Any device. Anyone.**<br/>Move files between your own devices and with other people, in rooms that update live. |
+| 🖼️ **Galeri** | **Every photo, connected.**<br/>Your photos and media in one place, linked to the rest of Deepelynx. |
+| ⟨/⟩ **Decode** | **From idea to app.**<br/>Describe an app in plain words, and Decode builds it. In development. |
+| 🟧 **Vocazo · Nutrila** | **Apps that already know you.**<br/>A language coach and a nutrition app, ready on day one. They use the Deepelynx AI, voice, Deflow and Dechat — always asking first. |
 
 ## How the modules talk to each other
 
