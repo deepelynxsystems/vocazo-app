@@ -101,6 +101,8 @@ Everything in Deepelynx is connected — but **nothing moves without you**.
 
 Deepelynx is in **invite-only early access**.
 
+**Languages by plan:** Plus: up to 4 languages · Premium: up to 10 · Pro and Ultra: every language Vocazo offers.
+
 👉 **[Get your invite card at deepelynx.com](https://deepelynx.com)**
 
 ## About this repository
