@@ -9,7 +9,7 @@ Ve arkasında: **Deepelynx — seni hatırlayan yapay zekâ.**
 
 [**Davet kartını al →**](https://deepelynx.com) · [English](README.md)
 
-[![Deepelynx. All your apps. One AI.](https://img.youtube.com/vi/D3fWvwWxBO0/maxresdefault.jpg)](https://www.youtube.com/watch?v=D3fWvwWxBO0)
+[![Deepelynx. All your apps. One AI.](https://img.youtube.com/vi/D3fWvwWxBO0/maxresdefault.jpg)](https://deepelynx.com/#film)
 
 *▶ 90 saniyede Deepelynx*
 
@@ -36,14 +36,13 @@ flowchart TB
     AI --- Deflow["⚡ Deflow<br/>planlar ve hatırlatmalar"]
     AI --- Deshare["🔗 Deshare<br/>cihazlar ve kişiler arası dosya"]
     AI --- Galeri["🖼️ Galeri<br/>fotoğraf ve medya"]
-    AI --- Decode["⟨/⟩ Decode<br/>uygulama ailesinin evi"]
+    AI --- Decode["⟨/⟩ Decode<br/>fikirden uygulamaya · geliştiriliyor"]
 
-    subgraph Aile["Deepelynx uygulama ailesi — hazır gelir"]
+    subgraph Aile["Deepelynx uygulama ailesi"]
         Vocazo["🟧 Vocazo<br/>dil koçu"]
         Nutrila["Nutrila<br/>beslenme"]
-        Vogma["Vogma<br/>marka adı bulucu"]
     end
-    Decode --> Aile
+    AI --- Aile
 
     Vocazo -. "haftandan kelimeler,<br/>tekrar hatırlatmaları" .-> Deflow
     Vocazo -. "ilerlemeni paylaş<br/>(önce 'kime?' sorar)" .-> Dechat
@@ -55,11 +54,11 @@ flowchart TB
 |---|---|
 | **Senin AI'ın** | Deepelynx'in kalbi. Adını sen koyarsın; her kullanıcı kendi AI'ına kendi ismini verir. Bir kere anlat, hatırlasın. Modüllerinin hepsini görür (bugünkü planların, maillerin, mesajların) ve izin verdiğinde harekete geçer: hatırlatma kurar, mail taslağı hazırlar, dosya gönderir, mesaj yazar. Hafızası görünür ve düzenlenebilir: bir notu silersen gider. |
 | **Dechat** | Mesajlaşma. İnsanlarla sohbetlerin burada; uygulamaların sana bir şey ilettiği yer de burası: paylaşılan bir özet, bir uygulamaya katılma daveti, gönderilmeden önce senin onayladığın bir taslak. |
-| **Demail** | Yanında yapay zekâyla mail: taslaklar ve ayıklama. Uygulamalar sadece dar bir kısmı (örneğin fişleri) okumak için izin isteyebilir; gelen kutunun tamamını asla. |
+| **Demail** | Yanında yapay zekâyla mail: taslaklar ve ayıklama. Uygulamalar dar bir kısmı (örneğin fişleri) okumak için, yalnızca senin izninle, izin isteyebilir. |
 | **Deflow** | Planlar, görevler ve hatırlatmalar. AI'ın ve uygulamaların buraya görev ekleyebilir, bu haftanın işlerini okuyabilir. |
 | **Deshare** | Kendi cihazların arasında ve başka insanlarla dosya taşı; anında güncellenen ortak odalarla. |
 | **Galeri** | Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlantılı. |
-| **Decode** | Deepelynx uygulama ailesinin evi. Hazır uygulamalarla gelir: **Vocazo** (dil koçu), **Nutrila** (beslenme), **Vogma** (marka adı bulucu). Bu uygulamalar Deepelynx'in içinde çalışır ve onun yeteneklerini kullanır: yapay zekâ, ses, Deflow ve Dechat. Sade cümlelerle anlatarak kendi uygulamanı kurmak sıradaki adım. |
+| **Decode** | Sade cümlelerle anlatarak bir fikirden uygulama kur. Geliştiriliyor. |
 
 ## Modüller birbiriyle nasıl konuşur
 
@@ -68,14 +67,14 @@ Deepelynx'te her şey birbirine bağlı, ama **sen olmadan hiçbir şey hareket 
 - **Her şeyin üstünde tek AI.** Her uygulamada kendini yeniden tanıtmazsın. AI'ına bir kere anlattığın şey, işe yarayacağı her yerde hazırdır.
 - **Uygulamalar dokunmadan önce sorar.** Bir uygulama AI'ı kullanmak, Deflow'unu okumak ya da Dechat'e paylaşmak istediğinde Deepelynx net bir izin penceresi gösterir: *Reddet · Bu sefer · Her zaman izin ver.*
 - **Göndermeden önce "Kime?".** Dechat ya da Demail üzerinden başka birine gidecek her şey önce alıcıyı sorar ve senin onaylayacağın bir taslak olarak düşer.
-- **Uygulamalar kapalı kutuda çalışır.** Her Decode uygulaması yalıtılmış bir alanda çalışır. Diğer verilerini okuyamaz, dışarıdan kod yükleyemez, verini izin vermediğin bir yere gönderemez.
+- **Uygulamalar yerinde kalsın diye tasarlandı.** Bir Decode uygulaması yalıtılmış çalışacak ve verini yalnızca senin izninle kullanacak şekilde tasarlandı — başka modülleri okumak veya bir şey göndermek dahil.
 
 ## Vocazo, bunların üstüne kurulu
 
 | Vocazo özelliği | Arkasındaki Deepelynx parçası |
 |---|---|
 | Maskot değil, Deepelynx yapay zekâsıyla çalışan bir koç | Deepelynx AI |
-| Açıklamalı konuşma pratiği | Decode içindeki Deepelynx yapay zekâsı |
+| Açıklamalı konuşma pratiği | Deepelynx yapay zekâsı, Deepelynx'in içinde |
 | Her ifadeyi dinle, yavaşlat, söyle ve geri bildirim al | Deepelynx sesi (konuşma tanıma ve seslendirme) |
 | Kendi haftandan kelimeler | Deflow (iznin ile) |
 | Hatırlatma olarak tekrar oturumları | Deflow |
@@ -84,7 +83,7 @@ Deepelynx'te her şey birbirine bağlı, ama **sen olmadan hiçbir şey hareket 
 
 ### Vocazo'nun kendisi nasıl hissettirir
 
-- **Kalp yok.** Hatalar nedeniyle birlikte deftere düşer, asla dışarıda kalmazsın.
+- **Kalp yok.** Hatalar, nedenleriyle birlikte deftere düşer — asla kilitlenmezsin.
 - **Kilit yok.** Yol haritası sıradaki durağı önerir, istediğin yere atlayabilirsin.
 - **Gerçek hayat sahneleri:** kendini tanıt, kafede sipariş ver, tren bileti al, otele giriş yap.
 - **Her sahnede dört adım:** Duy → Söyle → Kur → Yaşa.
@@ -109,7 +108,6 @@ Vocazo ve Deepelynx kapalı kaynaklı; burada kod yok. Bu depo şunların açık
 
 - **Geri bildirim ve hata bildirimi:** bir [issue](../../issues) aç.
 - **Sıradaki dil oylaması:** hangi dilin gelmesini istediğini [Discussions](../../discussions)'da yaz.
-- **Sürüm notları:** her güncellemede neyin değiştiği [Releases](../../releases)'da.
 
 ---
 

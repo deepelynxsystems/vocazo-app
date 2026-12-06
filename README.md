@@ -9,7 +9,7 @@ And behind it: **Deepelynx — the AI that remembers you.**
 
 [**Get your invite card →**](https://deepelynx.com) · [Türkçe](README.tr.md)
 
-[![Deepelynx. All your apps. One AI.](https://img.youtube.com/vi/D3fWvwWxBO0/maxresdefault.jpg)](https://www.youtube.com/watch?v=D3fWvwWxBO0)
+[![Deepelynx. All your apps. One AI.](https://img.youtube.com/vi/D3fWvwWxBO0/maxresdefault.jpg)](https://deepelynx.com/#film)
 
 *▶ Deepelynx in 90 seconds*
 
@@ -33,17 +33,16 @@ flowchart TB
 
     AI --- Dechat["💬 Dechat<br/>messages"]
     AI --- Demail["✉️ Demail<br/>mail"]
-    AI --- Deflow["⚡ Deflow<br/>plans & reminders"]
-    AI --- Deshare["🔗 Deshare<br/>files between devices & people"]
+    AI --- Deflow["⚡ Deflow<br/>plans and reminders"]
+    AI --- Deshare["🔗 Deshare<br/>files between devices and people"]
     AI --- Galeri["🖼️ Galeri<br/>photos & media"]
-    AI --- Decode["⟨/⟩ Decode<br/>home of the app family"]
+    AI --- Decode["⟨/⟩ Decode<br/>idea to app · in development"]
 
-    subgraph Family["Deepelynx app family — included"]
+    subgraph Family["Deepelynx app family"]
         Vocazo["🟧 Vocazo<br/>language coach"]
         Nutrila["Nutrila<br/>nutrition"]
-        Vogma["Vogma<br/>brand name finder"]
     end
-    Decode --> Family
+    AI --- Family
 
     Vocazo -. "words from your week,<br/>review reminders" .-> Deflow
     Vocazo -. "share progress<br/>(asks 'to whom?' first)" .-> Dechat
@@ -55,11 +54,11 @@ flowchart TB
 |---|---|
 | **Your AI** | The heart of Deepelynx. You choose its name — every user names their own. Tell it once, and it remembers. It sees across your modules — today's plans, your mail, your messages — and acts on them with your permission: set a reminder, draft a mail, send a file, write a message. Its memory is visible and editable: delete a note and it's gone. |
 | **Dechat** | Messaging. Chats with people — and the place where apps hand things to you: a shared summary, an invite to join an app, a draft you approve before it's sent. |
-| **Demail** | Mail, with the AI at your side for drafts and triage. Apps can ask to read narrow slices (for example, receipts) — never your whole inbox. |
+| **Demail** | Mail, with the AI at your side for drafts and triage. Apps can ask to read a narrow slice (for example, receipts), only with your permission. |
 | **Deflow** | Plans, tasks and reminders. Your AI and your apps can add tasks to it, and read what's on your plate this week. |
 | **Deshare** | Move files between your own devices and with other people, with shared rooms that update live. |
 | **Galeri** | Your photos and media in one place, connected to the rest of Deepelynx. |
-| **Decode** | Home of the Deepelynx app family. Comes with ready-made apps — **Vocazo** (language coach), **Nutrila** (nutrition), **Vogma** (brand name finder) — that run inside Deepelynx and use its features: AI, voice, Deflow and Dechat. Building your own apps by describing them in plain words is coming next. |
+| **Decode** | Turn an idea into an app by describing it in plain words. In development. |
 
 ## How the modules talk to each other
 
@@ -68,14 +67,14 @@ Everything in Deepelynx is connected — but **nothing moves without you**.
 - **One AI across everything.** You don't re-introduce yourself in every app. What you tell your AI once is available everywhere it's useful.
 - **Apps ask before they touch anything.** When an app wants to use the AI, read your Deflow, or share to Dechat, Deepelynx shows a clear permission prompt: *Deny · This time · Always allow.*
 - **"To whom?" before sending.** Anything that goes to another person through Dechat or Demail asks for the recipient first and lands as a draft you approve.
-- **Apps run in a closed box.** Every Decode app runs in an isolated sandbox. It can't read your other data, can't load outside code, and can't send your data anywhere you haven't allowed.
+- **Designed so that apps stay in their place.** A Decode app is designed to run in isolation and to use your data only with your permission — including reading other modules or sending anything out.
 
 ## Vocazo, built on top of all this
 
 | Vocazo feature | Deepelynx part behind it |
 |---|---|
 | A coach powered by the Deepelynx AI — not a mascot | Deepelynx AI |
-| Practice conversations with explanations | Deepelynx AI, inside Decode |
+| Practice conversations with explanations | Deepelynx AI, inside Deepelynx |
 | Hear every phrase, slow it down, speak and get feedback | Deepelynx voice (speech in & out) |
 | Words from your own week | Deflow (with your permission) |
 | Review sessions as reminders | Deflow |
@@ -87,7 +86,7 @@ Everything in Deepelynx is connected — but **nothing moves without you**.
 - **No hearts.** Mistakes go into your notebook with the *why* — you never get locked out.
 - **No locks.** The path suggests the next stop; you can jump anywhere.
 - **Real-life scenes:** introduce yourself, order at a café, buy a train ticket, check in at a hotel.
-- **Four steps per scene:** Listen → Say → Build → Live.
+- **Four steps per scene:** Hear → Say → Build → Live.
 - **5 languages, any direction:** 🇹🇷 Turkish · 🇬🇧 English · 🇫🇷 French · 🇩🇪 German · 🇪🇸 Spanish.
 - **Pick your goal and pace:** travel, work, school or fun — 5, 10, 15 or 20 minutes a day. Start from zero or find your level.
 
@@ -109,7 +108,6 @@ Vocazo and Deepelynx are closed-source; no code lives here. This repo is the pub
 
 - **Feedback & bug reports** — open an [issue](../../issues).
 - **Next language vote** — tell us which language should come next in [Discussions](../../discussions).
-- **Release notes** — what changed in each update, in [Releases](../../releases).
 
 ---
 
