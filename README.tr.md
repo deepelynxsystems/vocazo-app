@@ -19,7 +19,7 @@ Ve arkasında: **Deepelynx — seni hatırlayan yapay zekâ.**
 
 ## Vocazo pencere, Deepelynx ev.
 
-Vocazo tek başına bir uygulama değil, **Deepelynx'le birlikte gelen uygulama ailesinin** bir üyesi. Deepelynx; mesajların, maillerin, planların, dosyaların ve fotoğrafların için tek bir yer. Hepsinin başında, adını senin koyduğun ve seni hatırlayan tek bir yapay zekâ var.
+Vocazo tek başına bir uygulama değil, **Deepelynx'le birlikte gelen uygulama ailesinin** bir üyesi. Deepelynx; mesajların, maillerin, planların, dosyaların ve fotoğrafların için tek bir yer; fikirlerini uygulamaya çeviren Decode da bu ailenin parçası. Hepsinin başında, her uygulamada seni hatırlayan tek bir yapay zekâ var.
 
 Vocazo bu yüzden sıradan bir dil uygulamasının yapamadığını yapabiliyor: koçun seni zaten tanıyor, kelimeleri kendi haftandan çekebiliyor, tekrar oturumunu planına ekleyebiliyor ya da ilerlemeni bir arkadaşınla paylaşabiliyor. Her seferinde önce sana sorarak.
 
@@ -29,37 +29,39 @@ Vocazo bu yüzden sıradan bir dil uygulamasının yapamadığını yapabiliyor:
 
 ```mermaid
 flowchart TB
-    AI(("Senin AI'ın<br/>(adını sen koyarsın, seni hatırlar)"))
-
-    AI --- Dechat["💬 Dechat<br/>mesajlar"]
-    AI --- Demail["✉️ Demail<br/>mail"]
-    AI --- Deflow["⚡ Deflow<br/>planlar ve hatırlatmalar"]
-    AI --- Deshare["🔗 Deshare<br/>cihazlar ve kişiler arası dosya"]
-    AI --- Galeri["🖼️ Galeri<br/>fotoğraf ve medya"]
-    AI --- Decode["⟨/⟩ Decode<br/>fikirden uygulamaya · geliştiriliyor"]
+    AI(("✦ Deepelynx AI<br/>tüm uygulamalarda<br/>tek hafıza"))
 
     subgraph Aile["Deepelynx uygulama ailesi"]
-        Vocazo["🟧 Vocazo<br/>dil koçu"]
-        Nutrila["Nutrila<br/>beslenme"]
+        Dechat["💬 Dechat<br/>mesajlar"]
+        Demail["✉️ Demail<br/>mail"]
+        Deflow["⚡ Deflow<br/>planlar ve hatırlatmalar"]
+        Decode["⟨/⟩ Decode<br/>fikirden uygulamaya<br/>geliştiriliyor"]
+        Deshare["🔗 Deshare<br/>cihazlar ve kişiler<br/>arası dosya"]
+        Galeri["🖼️ Galeri<br/>fotoğraf ve medya"]
     end
-    AI --- Aile
 
-    Vocazo -. "haftandan kelimeler,<br/>tekrar hatırlatmaları" .-> Deflow
-    Vocazo -. "ilerlemeni paylaş<br/>(önce 'kime?' sorar)" .-> Dechat
+    AI --- Dechat & Demail & Deflow & Decode & Deshare & Galeri
+
+    subgraph Yapilan["Decode ile yapıldı"]
+        Vocazo["🟧 Vocazo<br/>dil koçu"]
+        Nutrila["🥗 Nutrila<br/>beslenme"]
+    end
+
+    Decode --> Vocazo & Nutrila
 ```
 
 ## Modüller
 
 | | |
 |---|---|
-| ✦ **Senin AI'ın** | **Adını sen koyarsın. Seni hatırlar.**<br/>Bir kere anlat, her uygulama bilsin. Planlarını, maillerini ve mesajlarını görür; sen demeden harekete geçmez. Hafızasını okuyabilir, düzenleyebilir, silebilirsin. |
+| ✦ **Deepelynx AI** | **Seni hatırlayan tek AI.**<br/>Bir kere anlat, her uygulama bilsin. Planlarını, maillerini ve mesajlarını görür; sen demeden harekete geçmez. Hafızasını okuyabilir, düzenleyebilir, silebilirsin. |
 | 💬 **Dechat** | **İnsanların ve uygulamalarının sana ulaştığı yer.**<br/>Arkadaşlarınla sohbetler; paylaşılan özetler, uygulama davetleri ve onayını bekleyen taslaklar. |
 | ✉️ **Demail** | **Yanında yazan biriyle mail.**<br/>AI'ınla taslak ve ayıklama. Uygulamalar dar bir kısmı (örneğin fişleri) yalnızca senin izninle isteyebilir. |
 | ⚡ **Deflow** | **Haftan tek bir yerde.**<br/>AI'ının ve uygulamalarının iznin ile ekleyebildiği planlar, görevler ve hatırlatmalar. |
 | 🔗 **Deshare** | **Her dosya. Her cihaz. Herkes.**<br/>Kendi cihazların arasında ve başka insanlarla, anında güncellenen odalarda dosya taşı. |
 | 🖼️ **Galeri** | **Her fotoğraf, bağlantılı.**<br/>Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlı. |
 | ⟨/⟩ **Decode** | **Fikirden uygulamaya.**<br/>Uygulamanı sade cümlelerle anlat, Decode kursun. Geliştiriliyor. |
-| 🟧 **Vocazo · Nutrila** | **Seni zaten tanıyan uygulamalar.**<br/>İlk günden hazır bir dil koçu ve bir beslenme uygulaması. Deepelynx yapay zekâsını, sesini, Deflow'u ve Dechat'i kullanırlar; her seferinde önce sorarak. |
+| 🟧 **Vocazo · Nutrila** | **Seni zaten tanıyan uygulamalar.**<br/>Decode ile yapılmış, ilk günden hazır bir dil koçu ve bir beslenme uygulaması. Deepelynx yapay zekâsını, sesini, Deflow'u ve Dechat'i kullanırlar; her seferinde önce sorarak. |
 
 ## Modüller birbiriyle nasıl konuşur
 

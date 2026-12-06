@@ -19,7 +19,7 @@ And behind it: **Deepelynx — the AI that remembers you.**
 
 ## Vocazo is the window. Deepelynx is the house.
 
-Vocazo is not a standalone app. It is part of the **app family that comes with Deepelynx** — one place for your messages, mail, plans, files and photos, with a single AI that you name yourself and that remembers you.
+Vocazo is not a standalone app. It is part of the **app family that comes with Deepelynx** — one place for your messages, mail, plans, files and photos, plus Decode for turning ideas into apps, with one AI that remembers you across every app.
 
 That is why Vocazo can do what a normal language app can't: your coach already knows you, it can pull words from your own week, and it can put a review session into your calendar or share your progress with a friend — always asking you first.
 
@@ -29,37 +29,39 @@ That is why Vocazo can do what a normal language app can't: your coach already k
 
 ```mermaid
 flowchart TB
-    AI(("Your AI<br/>(you name it, it remembers you)"))
-
-    AI --- Dechat["💬 Dechat<br/>messages"]
-    AI --- Demail["✉️ Demail<br/>mail"]
-    AI --- Deflow["⚡ Deflow<br/>plans and reminders"]
-    AI --- Deshare["🔗 Deshare<br/>files between devices and people"]
-    AI --- Galeri["🖼️ Galeri<br/>photos & media"]
-    AI --- Decode["⟨/⟩ Decode<br/>idea to app · in development"]
+    AI(("✦ Deepelynx AI<br/>one memory<br/>across every app"))
 
     subgraph Family["Deepelynx app family"]
-        Vocazo["🟧 Vocazo<br/>language coach"]
-        Nutrila["Nutrila<br/>nutrition"]
+        Dechat["💬 Dechat<br/>messages"]
+        Demail["✉️ Demail<br/>mail"]
+        Deflow["⚡ Deflow<br/>plans and reminders"]
+        Decode["⟨/⟩ Decode<br/>idea to app<br/>in development"]
+        Deshare["🔗 Deshare<br/>files between<br/>devices and people"]
+        Galeri["🖼️ Galeri<br/>photos & media"]
     end
-    AI --- Family
 
-    Vocazo -. "words from your week,<br/>review reminders" .-> Deflow
-    Vocazo -. "share progress<br/>(asks 'to whom?' first)" .-> Dechat
+    AI --- Dechat & Demail & Deflow & Decode & Deshare & Galeri
+
+    subgraph Built["Built with Decode"]
+        Vocazo["🟧 Vocazo<br/>language coach"]
+        Nutrila["🥗 Nutrila<br/>nutrition"]
+    end
+
+    Decode --> Vocazo & Nutrila
 ```
 
 ## The modules
 
 | | |
 |---|---|
-| ✦ **Your AI** | **Named by you. Remembers you.**<br/>Tell it once and every app knows. It sees your plans, mail and messages, and acts only when you say so. Its memory is yours to read, edit and delete. |
+| ✦ **Deepelynx AI** | **One AI that remembers you.**<br/>Tell it once and every app knows. It sees your plans, mail and messages, and acts only when you say so. Its memory is yours to read, edit and delete. |
 | 💬 **Dechat** | **Where people — and your apps — reach you.**<br/>Chats with friends, plus shared summaries, app invites and drafts that wait for your OK. |
 | ✉️ **Demail** | **Mail, with a writer at your side.**<br/>Drafts and triage with your AI. Apps can ask for a narrow slice, like receipts — only with your permission. |
 | ⚡ **Deflow** | **Your week, in one place.**<br/>Plans, tasks and reminders that your AI and your apps can add to, with your permission. |
 | 🔗 **Deshare** | **Any file. Any device. Anyone.**<br/>Move files between your own devices and with other people, in rooms that update live. |
 | 🖼️ **Galeri** | **Every photo, connected.**<br/>Your photos and media in one place, linked to the rest of Deepelynx. |
 | ⟨/⟩ **Decode** | **From idea to app.**<br/>Describe an app in plain words, and Decode builds it. In development. |
-| 🟧 **Vocazo · Nutrila** | **Apps that already know you.**<br/>A language coach and a nutrition app, ready on day one. They use the Deepelynx AI, voice, Deflow and Dechat — always asking first. |
+| 🟧 **Vocazo · Nutrila** | **Apps that already know you.**<br/>A language coach and a nutrition app built with Decode, ready on day one. They use the Deepelynx AI, voice, Deflow and Dechat — always asking first. |
 
 ## How the modules talk to each other
 
