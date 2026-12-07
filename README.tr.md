@@ -4,10 +4,10 @@
 
 # Vocazo — Deepelynx'in içinde yaşayan dil koçu
 
-**Kalp yok. Kilit yok. Gerçek hayat sahneleri, günde 10 dakika.**
+**Kalp yok. Seviye kilidi yok. Gerçek hayat sahneleri, günde 10 dakika.**
 Ve arkasında: **Deepelynx — seni hatırlayan yapay zekâ.**
 
-[**Davet kartını al →**](https://deepelynx.com) · [English](README.md)
+[**Vocazo'yu 7 gün dene →**](https://deepelynx.com/vocazo/try) · [Davet kartını al](https://deepelynx.com) · [English](README.md)
 
 [![Deepelynx. All your apps. One AI.](https://img.youtube.com/vi/D3fWvwWxBO0/maxresdefault.jpg)](https://deepelynx.com/#film)
 
@@ -87,7 +87,7 @@ Deepelynx'te her şey birbirine bağlı, ama **sen olmadan hiçbir şey hareket 
 ### Vocazo'nun kendisi nasıl hissettirir
 
 - **Kalp yok.** Hatalar, nedenleriyle birlikte deftere düşer — asla kilitlenmezsin.
-- **Kilit yok.** Yol haritası sıradaki durağı önerir, istediğin yere atlayabilirsin.
+- **Seviye kilidi yok.** Yol haritası sıradaki durağı önerir, istediğin yere atlayabilirsin.
 - **Gerçek hayat sahneleri:** kendini tanıt, kafede sipariş ver, tren bileti al, otele giriş yap.
 - **Her sahnede dört adım:** Duy → Söyle → Kur → Yaşa.
 - **5 dil, her yöne:** 🇹🇷 Türkçe · 🇬🇧 İngilizce · 🇫🇷 Fransızca · 🇩🇪 Almanca · 🇪🇸 İspanyolca.
@@ -100,6 +100,18 @@ Deepelynx'te her şey birbirine bağlı, ama **sen olmadan hiçbir şey hareket 
 | ![](assets/screen-languages-tr.png) | ![](assets/screen-today-tr.png) | ![](assets/screen-scene-tr.png) | ![](assets/screen-speak-tr.png) |
 
 ## Erişim
+
+### Vocazo'yu 7 gün dene
+
+- **7 gün, tüm seviyeler açık:** ilk günden A1'den C2'ye.
+- **E-postanı onaylayarak giriş yap:** gelen kutuna bir link gönderiyoruz; bir dokunuşla içeridesin. Şifre gerekmez.
+- **Her e-posta için bir deneme.**
+- **Bu cihaz seni hatırlar:** ilk girişten sonra aynı cihazda e-postanı yeniden yazınca doğrudan Vocazo'ya dönersin.
+- **7 günün sonunda** bekleme listesine geçersin; kapılar sırayla açılıyor.
+
+👉 **[Vocazo'yu 7 gün dene](https://deepelynx.com/vocazo/try)**
+
+### Deepelynx
 
 Deepelynx şu an **davetle erken erişimde**.
 

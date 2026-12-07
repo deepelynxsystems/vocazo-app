@@ -4,10 +4,10 @@
 
 # Vocazo — a language coach that lives inside Deepelynx
 
-**No hearts. No locks. Real-life scenes, 10 minutes a day.**
+**No hearts. No level locks. Real-life scenes, 10 minutes a day.**
 And behind it: **Deepelynx — the AI that remembers you.**
 
-[**Get your invite card →**](https://deepelynx.com) · [Türkçe](README.tr.md)
+[**Try Vocazo for 7 days →**](https://deepelynx.com/vocazo/try) · [Get your invite card](https://deepelynx.com) · [Türkçe](README.tr.md)
 
 [![Deepelynx. All your apps. One AI.](https://img.youtube.com/vi/D3fWvwWxBO0/maxresdefault.jpg)](https://deepelynx.com/#film)
 
@@ -87,7 +87,7 @@ Everything in Deepelynx is connected — but **nothing moves without you**.
 ### What Vocazo itself feels like
 
 - **No hearts.** Mistakes go into your notebook with the *why* — you never get locked out.
-- **No locks.** The path suggests the next stop; you can jump anywhere.
+- **No level locks.** The path suggests the next stop; you can jump anywhere.
 - **Real-life scenes:** introduce yourself, order at a café, buy a train ticket, check in at a hotel.
 - **Four steps per scene:** Hear → Say → Build → Live.
 - **5 languages, any direction:** 🇹🇷 Turkish · 🇬🇧 English · 🇫🇷 French · 🇩🇪 German · 🇪🇸 Spanish.
@@ -99,7 +99,19 @@ Everything in Deepelynx is connected — but **nothing moves without you**.
 |---|---|---|---|
 | ![](assets/screen-languages.png) | ![](assets/screen-today.png) | ![](assets/screen-scene.png) | ![](assets/screen-speak.png) |
 
-## Get access
+## Access
+
+### Try Vocazo for 7 days
+
+- **7 days, every level open:** A1 to C2, from the first day.
+- **Sign in by confirming your email:** we send a link to your inbox; one tap and you're in. No password needed.
+- **One trial per email.**
+- **This device remembers you:** after your first sign-in, entering your email again on the same device takes you straight back to Vocazo.
+- **After 7 days** you move to the waitlist, and doors open one by one.
+
+👉 **[Try Vocazo for 7 days](https://deepelynx.com/vocazo/try)**
+
+### Deepelynx
 
 Deepelynx is in **invite-only early access**.
 
