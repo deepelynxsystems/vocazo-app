@@ -103,7 +103,7 @@ Deepelynx'te her şey birbirine bağlı, ama **sen olmadan hiçbir şey hareket 
 
 Deepelynx şu an **davetle erken erişimde**.
 
-**Plana göre diller:** Plus: en fazla 4 dil · Premium: en fazla 10 · Pro ve Ultra: Vocazo'daki tüm diller.
+**Plana göre diller:** Plus, Vocazo'nun bugün konuştuğu tüm dilleri içerir: 5 dil, her yöne. 10 dile kadar Premium ile Pro ve Ultra planları yolda.
 
 👉 **[Davet kartını deepelynx.com'dan al](https://deepelynx.com)**
 
