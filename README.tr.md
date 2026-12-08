@@ -27,41 +27,22 @@ Vocazo bu yüzden sıradan bir dil uygulamasının yapamadığını yapabiliyor:
 
 ## Tek resimde Deepelynx
 
-```mermaid
-flowchart TB
-    AI(("✦ Deepelynx AI<br/>tüm uygulamalarda<br/>tek hafıza"))
-
-    subgraph Aile["Deepelynx uygulama ailesi"]
-        Dechat["💬 Dechat<br/>mesajlar"]
-        Demail["✉️ Demail<br/>mail"]
-        Deflow["⚡ Deflow<br/>planlar ve hatırlatmalar"]
-        Decode["⟨/⟩ Decode<br/>fikirden uygulamaya<br/>geliştiriliyor"]
-        Deshare["🔗 Deshare<br/>cihazlar ve kişiler<br/>arası dosya"]
-        Galeri["🖼️ Galeri<br/>fotoğraf ve medya"]
-    end
-
-    AI --- Dechat & Demail & Deflow & Decode & Deshare & Galeri
-
-    subgraph Yapilan["Decode ile yapıldı"]
-        Vocazo["🟧 Vocazo<br/>dil koçu"]
-        Nutrila["🥗 Nutrila<br/>beslenme"]
-    end
-
-    Decode --> Vocazo & Nutrila
-```
+<p align="center">
+  <img src="assets/deepelynx-family.tr.png" alt="En üstte tüm uygulamalarda tek hafıza olan Deepelynx AI; Deepelynx uygulama ailesine — Dechat, Demail, Deflow, Deshare, Galeri, Decode, Vocazo ve Nutrila — bağlı." width="100%">
+</p>
 
 ## Modüller
 
 | | |
 |---|---|
-| ✦ **Deepelynx AI** | **Seni hatırlayan tek AI.**<br/>Bir kere anlat, her uygulama bilsin. Planlarını, maillerini ve mesajlarını görür; sen demeden harekete geçmez. Hafızasını okuyabilir, düzenleyebilir, silebilirsin. |
-| 💬 **Dechat** | **İnsanların ve uygulamalarının sana ulaştığı yer.**<br/>Arkadaşlarınla sohbetler; paylaşılan özetler, uygulama davetleri ve onayını bekleyen taslaklar. |
-| ✉️ **Demail** | **Yanında yazan biriyle mail.**<br/>AI'ınla taslak ve ayıklama. Uygulamalar dar bir kısmı (örneğin fişleri) yalnızca senin izninle isteyebilir. |
-| ⚡ **Deflow** | **Haftan tek bir yerde.**<br/>AI'ının ve uygulamalarının iznin ile ekleyebildiği planlar, görevler ve hatırlatmalar. |
-| 🔗 **Deshare** | **Her dosya. Her cihaz. Herkes.**<br/>Kendi cihazların arasında ve başka insanlarla, anında güncellenen odalarda dosya taşı. |
-| 🖼️ **Galeri** | **Her fotoğraf, bağlantılı.**<br/>Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlı. |
-| ⟨/⟩ **Decode** | **Fikirden uygulamaya.**<br/>Uygulamanı sade cümlelerle anlat, Decode kursun. Geliştiriliyor. |
-| 🟧 **Vocazo · Nutrila** | **Seni zaten tanıyan uygulamalar.**<br/>Decode ile yapılmış, ilk günden hazır bir dil koçu ve bir beslenme uygulaması. Deepelynx yapay zekâsını, sesini, Deflow'u ve Dechat'i kullanırlar; her seferinde önce sorarak. |
+| <img src="assets/logos/deepelynx.png" width="24" align="absmiddle"> **Deepelynx AI** | **Seni hatırlayan tek AI.**<br/>Bir kere anlat, her uygulama bilsin. Planlarını, maillerini ve mesajlarını görür; sen demeden harekete geçmez. Hafızasını okuyabilir, düzenleyebilir, silebilirsin. |
+| <img src="assets/logos/dechat.png" width="24" align="absmiddle"> **Dechat** | **İnsanların ve uygulamalarının sana ulaştığı yer.**<br/>Arkadaşlarınla sohbetler; paylaşılan özetler, uygulama davetleri ve onayını bekleyen taslaklar. |
+| <img src="assets/logos/demail.png" width="24" align="absmiddle"> **Demail** | **Yanında yazan biriyle mail.**<br/>AI'ınla taslak ve ayıklama. Uygulamalar dar bir kısmı (örneğin fişleri) yalnızca senin izninle isteyebilir. |
+| <img src="assets/logos/deflow.png" width="24" align="absmiddle"> **Deflow** | **Haftan tek bir yerde.**<br/>AI'ının ve uygulamalarının iznin ile ekleyebildiği planlar, görevler ve hatırlatmalar. |
+| <img src="assets/logos/deshare.png" width="24" align="absmiddle"> **Deshare** | **Her dosya. Her cihaz. Herkes.**<br/>Kendi cihazların arasında ve başka insanlarla, anında güncellenen odalarda dosya taşı. |
+| <img src="assets/logos/galeri.png" width="24" align="absmiddle"> **Galeri** | **Her fotoğraf, bağlantılı.**<br/>Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlı. |
+| <img src="assets/logos/decode.png" width="24" align="absmiddle"> **Decode** | **Fikirden uygulamaya.**<br/>Uygulamanı sade cümlelerle anlat, Decode kursun. Geliştiriliyor. |
+| <img src="assets/logos/vocazo.png" width="24" align="absmiddle"> **Vocazo** · <img src="assets/logos/nutrila.png" width="24" align="absmiddle"> **Nutrila** | **Seni zaten tanıyan uygulamalar.**<br/>İlk günden hazır bir dil koçu ve bir beslenme uygulaması. Deepelynx yapay zekâsını, sesini, Deflow'u ve Dechat'i kullanırlar; her seferinde önce sorarak. |
 
 ## Modüller birbiriyle nasıl konuşur
 
@@ -133,3 +114,4 @@ Vocazo ve Deepelynx kapalı kaynaklı; burada kod yok. Bu depo şunların açık
 © 2025 Deepelynx. Tüm hakları saklıdır.
 
 </div>
+

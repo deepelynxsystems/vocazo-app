@@ -34,41 +34,22 @@ That is why Vocazo can do what a normal language app can't: your coach already k
 
 ## Deepelynx in one picture
 
-```mermaid
-flowchart TB
-    AI(("✦ Deepelynx AI<br/>one memory<br/>across every app"))
-
-    subgraph Family["Deepelynx app family"]
-        Dechat["💬 Dechat<br/>messages"]
-        Demail["✉️ Demail<br/>mail"]
-        Deflow["⚡ Deflow<br/>plans and reminders"]
-        Decode["⟨/⟩ Decode<br/>idea to app<br/>in development"]
-        Deshare["🔗 Deshare<br/>files between<br/>devices and people"]
-        Galeri["🖼️ Galeri<br/>photos & media"]
-    end
-
-    AI --- Dechat & Demail & Deflow & Decode & Deshare & Galeri
-
-    subgraph Built["Built with Decode"]
-        Vocazo["🟧 Vocazo<br/>language coach"]
-        Nutrila["🥗 Nutrila<br/>nutrition"]
-    end
-
-    Decode --> Vocazo & Nutrila
-```
+<p align="center">
+  <img src="assets/deepelynx-family.png" alt="Deepelynx AI at the top with one memory across every app, connected to the Deepelynx app family: Dechat, Demail, Deflow, Deshare, Galeri, Decode, Vocazo and Nutrila." width="100%">
+</p>
 
 ## The modules
 
 | | |
 |---|---|
-| ✦ **Deepelynx AI** | **One AI that remembers you.**<br/>Tell it once and every app knows. It sees your plans, mail and messages, and acts only when you say so. Its memory is yours to read, edit and delete. |
-| 💬 **Dechat** | **Where people — and your apps — reach you.**<br/>Chats with friends, plus shared summaries, app invites and drafts that wait for your OK. |
-| ✉️ **Demail** | **Mail, with a writer at your side.**<br/>Drafts and triage with your AI. Apps can ask for a narrow slice, like receipts — only with your permission. |
-| ⚡ **Deflow** | **Your week, in one place.**<br/>Plans, tasks and reminders that your AI and your apps can add to, with your permission. |
-| 🔗 **Deshare** | **Any file. Any device. Anyone.**<br/>Move files between your own devices and with other people, in rooms that update live. |
-| 🖼️ **Galeri** | **Every photo, connected.**<br/>Your photos and media in one place, linked to the rest of Deepelynx. |
-| ⟨/⟩ **Decode** | **From idea to app.**<br/>Describe an app in plain words, and Decode builds it. In development. |
-| 🟧 **Vocazo · Nutrila** | **Apps that already know you.**<br/>A language coach and a nutrition app built with Decode, ready on day one. They use the Deepelynx AI, voice, Deflow and Dechat — always asking first. |
+| <img src="assets/logos/deepelynx.png" width="24" align="absmiddle"> **Deepelynx AI** | **One AI that remembers you.**<br/>Tell it once and every app knows. It sees your plans, mail and messages, and acts only when you say so. Its memory is yours to read, edit and delete. |
+| <img src="assets/logos/dechat.png" width="24" align="absmiddle"> **Dechat** | **Where people — and your apps — reach you.**<br/>Chats with friends, plus shared summaries, app invites and drafts that wait for your OK. |
+| <img src="assets/logos/demail.png" width="24" align="absmiddle"> **Demail** | **Mail, with a writer at your side.**<br/>Drafts and triage with your AI. Apps can ask for a narrow slice, like receipts — only with your permission. |
+| <img src="assets/logos/deflow.png" width="24" align="absmiddle"> **Deflow** | **Your week, in one place.**<br/>Plans, tasks and reminders that your AI and your apps can add to, with your permission. |
+| <img src="assets/logos/deshare.png" width="24" align="absmiddle"> **Deshare** | **Any file. Any device. Anyone.**<br/>Move files between your own devices and with other people, in rooms that update live. |
+| <img src="assets/logos/galeri.png" width="24" align="absmiddle"> **Galeri** | **Every photo, connected.**<br/>Your photos and media in one place, linked to the rest of Deepelynx. |
+| <img src="assets/logos/decode.png" width="24" align="absmiddle"> **Decode** | **From idea to app.**<br/>Describe an app in plain words, and Decode builds it. In development. |
+| <img src="assets/logos/vocazo.png" width="24" align="absmiddle"> **Vocazo** · <img src="assets/logos/nutrila.png" width="24" align="absmiddle"> **Nutrila** | **Apps that already know you.**<br/>A language coach and a nutrition app, ready on day one. They use the Deepelynx AI, voice, Deflow and Dechat — always asking first. |
 
 ## How the modules talk to each other
 
@@ -140,3 +121,4 @@ Vocazo and Deepelynx are closed-source; no code lives here. This repo is the pub
 © 2025 Deepelynx. All rights reserved.
 
 </div>
+
