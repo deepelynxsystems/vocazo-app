@@ -49,7 +49,7 @@ That is why Vocazo can do what a normal language app can't: your coach already k
 | <img src="assets/logos/deshare.png" width="24" align="absmiddle"> **Deshare** | **Any file. Any device. Anyone.**<br/>Move files between your own devices and with other people, in rooms that update live. |
 | <img src="assets/logos/galeri.png" width="24" align="absmiddle"> **Galeri** | **Every photo, connected.**<br/>Your photos and media in one place, linked to the rest of Deepelynx. |
 | <img src="assets/logos/decode.png" width="24" align="absmiddle"> **Decode** | **From idea to app.**<br/>Describe an app in plain words, and Decode builds it. In development. |
-| <img src="assets/logos/vocazo.png" width="24" align="absmiddle"> **Vocazo** · <img src="assets/logos/nutrila.png" width="24" align="absmiddle"> **Nutrila** | **Apps that already know you.**<br/>A language coach and a nutrition app, ready on day one. They use the Deepelynx AI, voice, Deflow and Dechat — always asking first. |
+| <img src="assets/logos/vocazo.png" width="24" align="absmiddle"> **Vocazo**<br/><br/><img src="assets/logos/nutrila.png" width="24" align="absmiddle"> **Nutrila** | **Apps that already know you.**<br/>A language coach and a nutrition app, ready on day one. They use the Deepelynx AI, voice, Deflow and Dechat — always asking first. |
 
 ## How the modules talk to each other
 

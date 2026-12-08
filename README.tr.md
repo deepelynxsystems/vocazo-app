@@ -42,7 +42,7 @@ Vocazo bu yüzden sıradan bir dil uygulamasının yapamadığını yapabiliyor:
 | <img src="assets/logos/deshare.png" width="24" align="absmiddle"> **Deshare** | **Her dosya. Her cihaz. Herkes.**<br/>Kendi cihazların arasında ve başka insanlarla, anında güncellenen odalarda dosya taşı. |
 | <img src="assets/logos/galeri.png" width="24" align="absmiddle"> **Galeri** | **Her fotoğraf, bağlantılı.**<br/>Fotoğrafların ve medyan tek yerde, Deepelynx'in geri kalanıyla bağlı. |
 | <img src="assets/logos/decode.png" width="24" align="absmiddle"> **Decode** | **Fikirden uygulamaya.**<br/>Uygulamanı sade cümlelerle anlat, Decode kursun. Geliştiriliyor. |
-| <img src="assets/logos/vocazo.png" width="24" align="absmiddle"> **Vocazo** · <img src="assets/logos/nutrila.png" width="24" align="absmiddle"> **Nutrila** | **Seni zaten tanıyan uygulamalar.**<br/>İlk günden hazır bir dil koçu ve bir beslenme uygulaması. Deepelynx yapay zekâsını, sesini, Deflow'u ve Dechat'i kullanırlar; her seferinde önce sorarak. |
+| <img src="assets/logos/vocazo.png" width="24" align="absmiddle"> **Vocazo**<br/><br/><img src="assets/logos/nutrila.png" width="24" align="absmiddle"> **Nutrila** | **Seni zaten tanıyan uygulamalar.**<br/>İlk günden hazır bir dil koçu ve bir beslenme uygulaması. Deepelynx yapay zekâsını, sesini, Deflow'u ve Dechat'i kullanırlar; her seferinde önce sorarak. |
 
 ## Modüller birbiriyle nasıl konuşur
 
