@@ -4,6 +4,13 @@
 
 # Vocazo — a language coach that lives inside Deepelynx
 
+https://github.com/user-attachments/assets/2745a90a-cdeb-4b10-8ea8-a194ac452e7c
+
+▶️ Watch on YouTube: https://youtu.be/s0XZLSWkFOo
+
+**Try Vocazo for 7 days:** https://deepelynx.com/vocazo/try
+
+
 **No hearts. No level locks. Real-life scenes, 10 minutes a day.**
 And behind it: **Deepelynx — the AI that remembers you.**
 
